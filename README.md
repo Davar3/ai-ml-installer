@@ -12,7 +12,7 @@ A cross-platform Python script to quickly install essential AI/ML libraries on *
 
 1. **Clone or download this repository:**
    ```bash
-   git clone https://github.com/yourusername/ai-ml-installer.git
+   git clone https://github.com/Davar3/ai-ml-installer.git
    cd ai-ml-installer
    ```
 
@@ -134,13 +134,6 @@ For TensorFlow GPU support, install CUDA and cuDNN separately, then:
 ```bash
 pip install tensorflow[and-cuda]
 ```
-
-## 📋 Alternative Files
-
-- **`ai_ml_requirements.txt`** - Requirements file for pip install
-- **`requirements.txt`** - Exact package versions (locked dependencies)
-- **`install_ai_libraries.bat`** - Windows batch script (legacy)
-- **`install_ai_libraries.ps1`** - PowerShell script (legacy)
 
 ## 🐛 Troubleshooting
 
